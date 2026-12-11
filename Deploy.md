@@ -61,14 +61,14 @@ ArgoCD syncs from whatever `repoURL` says. If it still points at the upstream
 repo, your pushes never reach the cluster.
 
 ```bash
-gh repo fork LondheShubham153/devboard --clone --remote
+gh repo fork LondheSumbul153/devboard --clone --remote
 cd devboard && git checkout mega-project
 
 GH_USER=<your-github-username>
 
 # macOS (BSD sed):
-grep -rl 'LondheShubham153/devboard.git' gitops/argocd \
-  | xargs sed -i '' "s|LondheShubham153/devboard.git|${GH_USER}/devboard.git|g"
+grep -rl 'LondheSumbul153/devboard.git' gitops/argocd \
+  | xargs sed -i '' "s|LondheSumbul153/devboard.git|${GH_USER}/devboard.git|g"
 
 # Linux (GNU sed): same, but  sed -i  with no ''
 ```
