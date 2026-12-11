@@ -1,3 +1,22 @@
+# DevBoard — End-to-End DevOps & AI Assistant Implementation
+
+> **Implemented & Documented by:** [Sumbul Zahra](https://github.com/Sumbulzahra) ([LinkedIn](https://www.linkedin.com/in/miss-s-zahra/))
+> **Repository:** `https://github.com/Sumbulzahra/devboard-ai-assistant`
+
+## My Hands-On Implementation & Key Learnings
+
+While deploying, troubleshooting, and version-controlling this full-stack DevOps & AI Assistant project on AWS, I worked through real-world cloud infrastructure, container networking, and GitHub security workflows:
+
+* **AWS EC2 Cloud Deployment & Reverse Proxy:** Provisioned and managed an Ubuntu EC2 instance (`us-east-1`), configured Nginx as a reverse proxy gateway to route traffic between the frontend and backend services, and resolved HTTP `502 Bad Gateway` errors by verifying upstream service health and port bindings.
+* **Disk Space & Environment Management:** Monitored root filesystem utilization (`df -h`) on a constrained 23 GB EC2 volume (~89.7% usage) and verified clean repository staging without leaking local `.env` secrets or heavy build artifacts.
+* **Git Identity & Commit Attribution:** Configured global Git author metadata (`user.name` and `user.email`) and amended commit history (`git commit --amend --reset-author`) so commits accurately link to my GitHub profile.
+* **Git Remote Re-wiring & Branch Management:** Migrated the repository from an upstream template remote to my own public repository (`git remote set-url origin ...`) and standardized the default branch to `main`.
+* **GitHub Security & Scoped Authentication:** Resolved `403` permission rejections and `workflow` scope restrictions by generating a scoped GitHub Personal Access Token (PAT) with both `repo` and `workflow` permissions to push `.github/workflows/` CI/CD pipelines securely.
+* **Full-Stack & Cloud-Native Architecture Exploration:** Hands-on experience working across multi-service Docker Compose setups, Go (Gin) + PostgreSQL APIs, Python Flask SSE AI streaming with Ollama (`llama3.2:1b`), Kubernetes manifests, Helm charts, Terraform IaC, and DevSecOps CI/CD pipelines (GitHub Actions, SonarQube, Trivy, Gitleaks, Argo CD).
+
+---
+
+
 # DevBoard
 
 A small task tracker (projects, tasks, a kanban board, and an AI assistant) built
